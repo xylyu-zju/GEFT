@@ -1,0 +1,40 @@
+[node] loading /home/xylv@iaclab.ic/python_code/analog-gpt/exp/models/ogbn_products/202604/medium24/label/sv_d1n24_h512_l8_b256_mpe1024_e200_ds_gelu_tv-1_lr2e-4_wr0.3_norm1_eps1e-10_beta20.99_short_ema0_0.9999_adp0.1_pdp0.1_edp0_mdp0_lsi0_wd0.02_sfam_sum_trial_no_x
+[ckpt] vocab @ /home/xylv@iaclab.ic/python_code/analog-gpt/data/OGB/ogbn_products/vocab1024no_x
+[2026-12-08 12:00:24.755201] Vocab is already built and saved in /home/xylv@iaclab.ic/python_code/analog-gpt/data/OGB/ogbn_products/vocab1024no_x!
+[ckpt] building tokenizer ...
+[2026-12-08 12:00:24.755299] Loading vocab from /home/xylv@iaclab.ic/python_code/analog-gpt/data/OGB/ogbn_products/vocab1024no_x ...
+[2026-12-08 12:00:24.755783] vocab size=557 skipped=0 (dump suppressed)
+label token id to be converted to -100 is set()
+[ckpt] constructing model ...
+Applying dropout in backbone transformer
+
+Monkey Patch LlamaModel's method `_update_causal_mask`!
+
+Pooling in last layer is last!
+[ckpt] loading weights from /home/xylv@iaclab.ic/python_code/analog-gpt/exp/models/ogbn_products/202604/medium24/label/sv_d1n24_h512_l8_b256_mpe1024_e200_ds_gelu_tv-1_lr2e-4_wr0.3_norm1_eps1e-10_beta20.99_short_ema0_0.9999_adp0.1_pdp0.1_edp0_mdp0_lsi0_wd0.02_sfam_sum_trial_no_x/epoch_197 ...
+[ckpt] loading DeepSpeed client state /home/xylv@iaclab.ic/python_code/analog-gpt/exp/models/ogbn_products/202604/medium24/label/sv_d1n24_h512_l8_b256_mpe1024_e200_ds_gelu_tv-1_lr2e-4_wr0.3_norm1_eps1e-10_beta20.99_short_ema0_0.9999_adp0.1_pdp0.1_edp0_mdp0_lsi0_wd0.02_sfam_sum_trial_no_x/epoch_197/global_step215424/mp_rank_00_model_states.pt
+[ckpt] missing=0 unexpected=0
+[ckpt] ready on cuda
+[node] full-graph inference on 14 nodes
+[Warning] Set eos_idx to 100000000 for task node!
+[node] label counts: {'other': 14, 'current_mirror': 0, 'diff_pair': 0}
+[graph] loading /home/xylv@iaclab.ic/python_code/analog-gpt/exp/models/ogbg_analog/202509/0925/mr_dfpr_node/01/eval/small/newgraphlabel/new0930/1001/contrast02/sv_ns_h128_l2_b128_mpe1024_e100_ds_gelu_tv-1_lr3e-4_wr0.3_norm1_eps1e-10_beta20.99_short_ema0_0.9999_adp0.1_pdp0.1_edp0.0_mdp0_lsi0.1_wd0.02_no_pt
+[ckpt] vocab @ /home/xylv@iaclab.ic/python_code/analog-gpt/data/OGB/ogbg_analog_1024/vocab
+[2026-12-08 12:00:28.881631] Vocab is already built and saved in /home/xylv@iaclab.ic/python_code/analog-gpt/data/OGB/ogbg_analog_1024/vocab!
+[ckpt] building tokenizer ...
+[2026-12-08 12:00:28.881707] Loading vocab from /home/xylv@iaclab.ic/python_code/analog-gpt/data/OGB/ogbg_analog_1024/vocab ...
+[2026-12-08 12:00:28.882879] vocab size=1509 skipped=0 (dump suppressed)
+label token id to be converted to -100 is set()
+[ckpt] constructing model ...
+Applying dropout in backbone transformer
+
+Monkey Patch LlamaModel's method `_update_causal_mask`!
+
+Pooling in last layer is last!
+[ckpt] loading weights from /home/xylv@iaclab.ic/python_code/analog-gpt/exp/models/ogbg_analog/202509/0925/mr_dfpr_node/01/eval/small/newgraphlabel/new0930/1001/contrast02/sv_ns_h128_l2_b128_mpe1024_e100_ds_gelu_tv-1_lr3e-4_wr0.3_norm1_eps1e-10_beta20.99_short_ema0_0.9999_adp0.1_pdp0.1_edp0.0_mdp0_lsi0.1_wd0.02_no_pt/epoch_99 ...
+[ckpt] loading DeepSpeed client state /home/xylv@iaclab.ic/python_code/analog-gpt/exp/models/ogbg_analog/202509/0925/mr_dfpr_node/01/eval/small/newgraphlabel/new0930/1001/contrast02/sv_ns_h128_l2_b128_mpe1024_e100_ds_gelu_tv-1_lr3e-4_wr0.3_norm1_eps1e-10_beta20.99_short_ema0_0.9999_adp0.1_pdp0.1_edp0.0_mdp0_lsi0.1_wd0.02_no_pt/epoch_99/global_step2000/mp_rank_00_model_states.pt
+[ckpt] missing=0 unexpected=0
+[ckpt] ready on cuda
+[Warning] Set eos_idx to 100000000 for task graph!
+[graph] circuit type = 1 (Amplifier), p=0.969
+[done] wrote exp/virtuoso_e2e_out/smoke_full/result.json

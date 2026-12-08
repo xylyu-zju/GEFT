@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "source": "adj_csv:/home/xylv@iaclab.ic/python_code/try_compress/AnalogGenie/Dataset/100/Graph100.csv"
+  },
+  "num_nodes": 14,
+  "subcircuits": {
+    "per_node": [
+      {
+        "node": "VDD",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "VSS",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "IOUT1",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "NM1",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "NM1_D",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "NM1_G",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "NM1_S",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "NM1_B",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "R1",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "R1_P",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "R1_N",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "R2",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "R2_P",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "R2_N",
+        "label": 0,
+        "label_name": "other"
+      }
+    ],
+    "devices": [
+      {
+        "node": "NM1",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "R1",
+        "label": 0,
+        "label_name": "other"
+      },
+      {
+        "node": "R2",
+        "label": 0,
+        "label_name": "other"
+      }
+    ],
+    "counts": {
+      "other": 14,
+      "current_mirror": 0,
+      "diff_pair": 0
+    }
+  },
+  "circuit_type": {
+    "label": 1,
+    "label_name": "Amplifier",
+    "probs": {
+      "Basic Cell": 0.004337262827903032,
+      "Amplifier": 0.9693185687065125,
+      "Comparator": 0.0003495270211715251,
+      "Reference": 0.0009475412662141025,
+      "PLL": 0.000390881672501564,
+      "Oscillator": 0.00022758498380426317,
+      "Mixer": 0.0003829860652331263,
+      "Noise": 0.018095960840582848,
+      "Filter": 0.0001691655197646469,
+      "Switched-capacitor-circuits": 0.0016917455941438675,
+      "Converter": 0.0019628391601145267,
+      "Feedback and Stability": 0.0006671660812571645,
+      "Transceiver": 0.00024528539506718516,
+      "Others": 0.0012133289128541946
+    }
+  }
+}
