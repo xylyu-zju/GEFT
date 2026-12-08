@@ -1,0 +1,11 @@
+transistor,group
+NM1,current_mirror_1
+NM2,current_mirror_1
+NM7,current_mirror_2
+NM5,current_mirror_2
+NM6,current_mirror_2
+NM9,current_mirror_3
+NM8,current_mirror_3
+NM10,current_mirror_3
+NM13,current_mirror_4
+NM12,current_mirror_4
