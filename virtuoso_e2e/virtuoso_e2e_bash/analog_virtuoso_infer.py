@@ -1212,7 +1212,7 @@ def build_argparser() -> argparse.ArgumentParser:
     src.add_argument("--cell", default=None, help="Virtuoso cell (with --lib)")
     src.add_argument("--cir", default=None, help="Offline AnalogGenie .cir netlist")
     src.add_argument("--port", default=None, help="Offline Port*.txt (optional)")
-    src.add_argument("--adj-csv", default=None, help="Offline AnalogGenie Graph*.csv adjacency")
+    src.add_argument("--adj-csv", default=None, help="Offline Analog Graph*.csv adjacency")
     src.add_argument("--env-file", default=None, help="virtuoso-bridge .env path")
 
     model = p.add_argument_group("models")
@@ -1226,7 +1226,7 @@ def build_argparser() -> argparse.ArgumentParser:
 
     feat = p.add_argument_group("features")
     feat.add_argument("--ds-paths-csv", default=None, help="Graph*_ds_paths.csv")
-    feat.add_argument("--compute-ds-paths", action="store_true", help="run AnalogGenie path analyzer")
+    feat.add_argument("--compute-ds-paths", action="store_true", help="run Analog path analyzer")
     feat.add_argument("--circuit-id", type=int, default=0)
 
     p.add_argument("--output-dir", default=str(REPO_ROOT / "exp/virtuoso_e2e_out"))
